@@ -30,3 +30,6 @@ Challenge lab
 
 Module 4 Knowledge Check
 <img width="1482" height="916" alt="image" src="https://github.com/user-attachments/assets/b1b8dcb3-733a-4586-8856-cabcb808fe53" />
+
+Module 5 Knowledge Check
+<img width="1513" height="932" alt="image" src="https://github.com/user-attachments/assets/cbf82073-63a4-4cf5-8edc-472829d42089" />
