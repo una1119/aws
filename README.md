@@ -40,4 +40,5 @@ Lab 5 - Guided Lab: Facial Recognition
 Module 6 Knowledge Check
 <img width="1587" height="939" alt="image" src="https://github.com/user-attachments/assets/1e2db617-638c-4eb1-a6e1-9350b419f3f3" />
 
-
+Lab 6 - Amazon Lex - Create a chatbot
+<img width="922" height="949" alt="image" src="https://github.com/user-attachments/assets/74dfc939-dcb1-4cc3-a452-284e9f0b6bc3" />
